@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2025-02-01T00:00:00.000Z" agent="5.0" version="20.8.3" editor="www.diagrams.net" type="device">
+  <diagram id="travelConciergeDiagram" name="Travel Concierge Architecture">
+    <mxGraphModel dx="1554" dy="737" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Travel Concierge System -->
+        <mxCell id="tc1" value="Travel Concierge System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="250" y="40" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Intent Agent -->
+        <mxCell id="ia1" value="Intent Agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="260" y="140" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow System -> Intent Agent -->
+        <mxCell id="arrow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1" edge="1" parent="1" source="tc1" target="ia1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Search Agent -->
+        <mxCell id="sa1" value="Search Agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="260" y="240" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow Intent -> Search -->
+        <mxCell id="arrow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="ia1" target="sa1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- SearchPlacesTool -->
+        <mxCell id="tool1" value="SearchPlacesTool" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fde9d9;strokeColor=#d79b00;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="550" y="240" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow SearchAgent -> SearchPlacesTool -->
+        <mxCell id="arrow3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="sa1" target="tool1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Itinerary Builder Agent -->
+        <mxCell id="iba1" value="Itinerary Builder Agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="260" y="340" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow Search -> Itinerary Builder -->
+        <mxCell id="arrow4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="sa1" target="iba1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- TravelTimeEstimatorTool -->
+        <mxCell id="tool2" value="TravelTimeEstimatorTool" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fde9d9;strokeColor=#d79b00;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="550" y="340" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow Itinerary Builder -> TravelTimeEstimatorTool -->
+        <mxCell id="arrow5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="iba1" target="tool2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Formatter Agent -->
+        <mxCell id="fa1" value="Formatter Agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="260" y="440" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow ItineraryBuilder -> Formatter -->
+        <mxCell id="arrow6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="iba1" target="fa1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- UI Output -->
+        <mxCell id="ui1" value="Streamlit UI Output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="260" y="540" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow Formatter -> UI -->
+        <mxCell id="arrow7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1" edge="1" parent="1" source="fa1" target="ui1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
